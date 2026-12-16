@@ -27,7 +27,7 @@ L'authentification passe par une **GitHub App** propre au site, installée sur l
 1. Organisation > Settings > Developer settings > GitHub Apps > **New GitHub App**.
 2. Nom : `Decap <site>` (34 caractères maximum, unique sur GitHub). Homepage URL : l'adresse du dépôt.
 3. Callback URL : `https://<adresse-du-site>/oauth/redirect` (en local : `http://localhost:8787/oauth/redirect`).
-4. Cocher **Expire user authorization tokens**. Décocher *Request user authorization during installation*, *Enable Device Flow* et *Webhook > Active*.
+4. Expiration des jetons : active par défaut sur une nouvelle App (jeton de 8 h, renouvelable 6 mois). Le vérifier dans **Optional Features > User-to-server token expiration** : « Opt-out » affiché signifie active ; « Opt-in » affiché, cliquer dessus. Décocher *Request user authorization during installation*, *Enable Device Flow* et *Webhook > Active*.
 5. Repository permissions : **Contents : Read and write**, **Pull requests : Read and write** (Metadata passe en lecture seule automatiquement). Rien d'autre.
 6. Where can this GitHub App be installed : **Only on this account**.
 7. Créer, noter le **Client ID**, générer un **client secret**.
